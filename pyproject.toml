@@ -6,7 +6,12 @@ authors = ["RomrerioPrevious <ggJohn12345@yandex.ru>"]
 readme = "README.md"
 
 [tool.poetry.dependencies]
-python = "^3.10"
+python = ">=3.10,<3.15"
+customtkinter = "^5.2.2"
+pytest-playwright = "^0.7.2"
+icecream = "^2.1.8"
+pyinstaller = "^6.17.0"
+fake-useragent = "^2.2.0"
 
 
 [build-system]
